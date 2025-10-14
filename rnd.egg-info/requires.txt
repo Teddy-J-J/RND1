@@ -1,0 +1,10 @@
+accelerate
+torch>=2.8
+transformers
+rich
+
+[flashinfer]
+flashinfer-python
+
+[sglang]
+sglang[all]
